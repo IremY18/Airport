@@ -83,8 +83,9 @@ You can also open the project in IntelliJ IDEA and run `HelloApplication`.
 _Add screenshots of the Management and Seat Map views here._
 
 ```
-![Management view](<img width="1917" height="1018" alt="Ekran görüntüsü 2026-12-15 175417" src="https://github.com/user-attachments/assets/739ed686-52ef-48cf-a1ba-047aabc33304" />)
-![Seat map](<img width="1917" height="1016" alt="Ekran görüntüsü 2026-12-15 175401" src="https://github.com/user-attachments/assets/c2bd6cc5-ebc1-4bd1-bda9-97b9df8fc8c4" />)
+<img width="1917" height="1018" alt="Management view" src="https://github.com/user-attachments/assets/739ed686-52ef-48cf-a1ba-047aabc33304" />
+
+<img width="1917" height="1016" alt="Seat map" src="https://github.com/user-attachments/assets/c2bd6cc5-ebc1-4bd1-bda9-97b9df8fc8c4" />
 ```
 
 ## Technologies
